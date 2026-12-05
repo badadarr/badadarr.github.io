@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05",
-  "total_days": 250,
+  "last_updated": "2026-12-06",
+  "total_days": 251,
   "logs": [
     {
       "date": "2026-03-28",
@@ -2250,6 +2250,15 @@
       "tag": "AI",
       "type": "auto",
       "source": "github-actions:learning",
+      "duration": "30m"
+    },
+    {
+      "date": "2026-12-06",
+      "day": 251,
+      "note": "Latihan komunikasi: tulis ringkasan perubahan minggu ini (2-3 kalimat).",
+      "tag": "Reflection",
+      "type": "auto",
+      "source": "github-actions:sunday",
       "duration": "30m"
     }
   ]
